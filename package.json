@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "ts-node": "^10.9.2"
+  },
+  "name": "u2-typescript-lucas_cardenas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "ex01": "ts-node /src/1tipos_basicos.ts",
+    "ex02": "ts-node /src/2tipos_avanzados.ts",
+    "ex03": "ts-node /src/3funciones.ts",
+    "ex04": "ts-node /src/4clases.ts",
+    "ex05": "ts-node /src/5modulos.ts",
+    "ex06": "ts-node /src/6interfaces.ts",
+    "ex07": "ts-node /src/7decoradores.ts",
+    "ex08": "ts-node /src/8promesas.ts",
+    "ex09": "ts-node /src/9asincronismo.ts",
+    "ex10": "ts-node /src/10tipos.ts",
+    "ex11": "ts-node /src/11interface_clase.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LusCard/U2-typescript-lucas_cardenas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LusCard/U2-typescript-lucas_cardenas/issues"
+  },
+  "homepage": "https://github.com/LusCard/U2-typescript-lucas_cardenas#readme"
+}
